@@ -1,0 +1,135 @@
+:root {
+    --gris-oscuro: #2D303D;
+    --verde-claro: #A1B9B7;
+    --color-letra1: #374D51;
+    --color-letra2: #FFFFFF;
+    --color-Letra3: #8DAEAC;
+    --azul-principal: #337ab7;
+    --gris-claro-fondo: #f4f4f4;
+}
+
+/*======================
+    Estilos generales
+======================*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-letra1);
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5; /* Agregado para mejor espaciado entre líneas */
+}
+
+main {
+    margin: 20px auto;
+    display: flex;
+    width: 800px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    min-height: 841.89px; /* Opcional: mantener el tamaño mínimo de un A4 */
+}
+
+aside {
+    width: 35%;
+    background-color: var(--gris-oscuro);
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section {
+    width: 65%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: var(--gris-claro-fondo);
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0;
+    color: var(--azul-principal);
+}
+
+h3 {
+    font-size: 16px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--verde-claro);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    font-size: 14px;
+    margin: 0;
+    color: var(--color-letra1);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/*======================
+    Aside
+======================*/
+#foto-perfil {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    border: 3px solid var(--verde-claro);
+}
+
+.habilidades-aside, .seccion-aside {
+    width: 100%;
+}
+
+.habilidades-aside ul li:before,
+.seccion-aside ul li:before {
+    content: "•";
+    color: var(--verde-claro);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/*======================
+    Section
+======================*/
+#portada {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#portada hr {
+    border: 1px solid var(--azul-principal);
+    width: 50%;
+    margin: 10px auto;
+}
+
+.section-resumen, .section-experiencia, .section-formacion {
+    margin-bottom: 20px;
+}
+
+.experiencia, .formacion {
+    margin-bottom: 15px;
+}
+
+.experiencia-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.experiencia-fecha {
+    color: var(--color-Letra3);
+    font-style: italic;
+}
